@@ -1,0 +1,17 @@
+<template>
+    <div class="app flex-center">
+        <div class="app-card">
+            <header>
+                <h1 class="flex-center">Weather App</h1>
+            </header>
+            <section class="slds-m-around-large">
+                <form onsubmit={submitHandler}>
+                    <input type="text" class="width100" placeholder="Enter city name" required spellcheck="false" 
+                        onkeyup={searchHandler}/>
+                    <button type="submit" class="slds-m-top_large">Search</button>
+                    
+                </form>
+            </section>
+        </div>
+    </div>
+</template>

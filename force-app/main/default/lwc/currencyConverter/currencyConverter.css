@@ -1,0 +1,48 @@
+
+.currency-app{
+    background: url('sfsites/c/resource/currencyConverterAssets/currencyConverterAssets/currencyAppBackground.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding:16px;
+}
+.custom-card{
+    max-width: 520px;
+    background: #0b2451;
+    border-radius: 25px;
+    min-width: 370px;
+    padding: 16px;
+}
+.custom-button, .custom-button:hover, .custom-button:active{
+    background-color: #f9ba49;
+    color: #0c2451;
+    padding: 12px;
+    font-size: 24px;
+    margin-top: 12px;
+}
+.custom-icon{
+    padding: 10px;
+    margin-top: 18px;
+    align-items: center;
+    margin-left: 14px;
+    transform: rotate(45deg);
+}
+.image-style{
+    display: block;
+    margin: auto;
+}
+.result{
+    color: #1b6ffd;
+    font-size: 24px;
+    margin-bottom: 24px;
+    font-weight: bold;
+}
+.result-to{
+    color: #cc680a;
+}

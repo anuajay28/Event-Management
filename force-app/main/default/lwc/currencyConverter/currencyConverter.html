@@ -1,0 +1,57 @@
+<template>
+    <div class="currency-app">
+        <div class="container">
+            <div class="slds-card custom-card">
+                <form onsubmit={submitHandler}>
+              <h1 class="slds-text-heading_large slds-text-color_inverse slds-text-align_center slds-m-bottom_large">Currency Converter</h1>
+                 <!--image-->
+                 <img src={currencyImage}  class="image-style" alt="currency icon" height="150" width="150"></img>
+
+                 <lightning-input type="number" name="amount"  placeholder="Amount" variant="label_hidden" 
+                                  required class="slds-m-vertical-/X-large" onchange={handleChange}></lightning-input>
+
+                <div class="slds-grid slds-gutters baseline slds-m-vertical_x-large">
+                    <div class="slds-col">
+                        
+                        <lightning-combobox
+                                name="countryFrom"
+                                label="From"
+                                variant="label_hidden" 
+                                value={countryFrom}
+                                placeholder="Currency"
+                                options={countryList}
+                                onchange={handleChange} >
+                        </lightning-combobox>
+
+                    </div>
+                    <div class="slds-col ">
+                    <lightning-icon class="custom-icon"  icon-name='action:change_record_type' alternative-text='change_record_type' size='small' title='change_record_type'></lightning-icon>
+                    </div>
+                    <div class="slds-col">
+                        <lightning-combobox
+                                    name="countryTo"
+                                    label="To"
+                                    variant="label_hidden" 
+                                    value={countryTo}
+                                    placeholder="Currency"
+                                    options={countryList}
+                                    onchange={handleChange} >
+                            </lightning-combobox>
+                    </div>
+                </div>
+                <div class="slds-text-align_center">
+                    <template if:true={result}>
+                        <div class="result">{amount} {countryFrom} = <span class="result-to">{result} {countryTo}</span></div>
+                    </template>
+                    <template if:true={error}>
+                        <div class="result">{error}</div>
+                    </template>
+                
+                <button type="submit" class="slds-button custom-button slds-button_stretch">Convert</button>
+                </div>
+            </form>
+            </div>
+
+        </div>
+    </div>
+</template>
